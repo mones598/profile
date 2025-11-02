@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Social Links</title>
+<!-- رابط مكتبة أيقونات Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* يجعل الأبعاد تشمل الحواف */
+    font-family: Arial, sans-serif;
+}
+body {
+    
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 100vh;
+    background-color: #111;
+    font-family: Arial, sans-serif;
+    border: rgba(137, 168, 168, 0.11);
+    border-radius: 40px;
+    color: #fff;
+}
+.social-links {
+    display: flex;
+    gap: 30px;
+}
+
+.social-links a {
+    color: #fff;
+    font-size: 40px;
+    text-decoration: none;
+    transition: 0.3s;
+    position: relative;
+}
+
+/* تأثير الإضاءة عند المرور */
+.social-links a:hover {
+    color: #00ffea;
+    text-shadow: 0 0 10px #07f743e8, 0 0 20px #d60ecc, 0 0 30px #00ffea;
+    cursor: pointer; /* تغيير شكل الفأرة */
+}
+
+/* تأثير عند الضغط (click) */
+.social-links a:active {
+    transform: scale(0.9);
+    filter: brightness(150%);
+}
+
+/* لون خاص لكل أيقونة */
+.facebook:hover { color: #3b5998; text-shadow: 0 0 10px #3b5998; }
+.instagram:hover { color: #e4405f; text-shadow: 0 0 10px #e4405f; }
+.whatsapp:hover { color: #25D366; text-shadow: 0 0 10px #25D366; }
+
+</style>
+</head>
+<body>
+    <div class="social-links">
+    <a href="https://www.facebook.com/share/1DGMRExGkz/" class="facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>
+    <a href="https://www.instagram.com/mwnsbwlhwl?igsh=dmsxZTEzN2F4ZnZo" class="instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+    <a href="https://wa.me/+218 93-1803680" class="whatsapp" target="_blank"><i class="fab fa-whatsapp"></i></a>
+</div>
+    هذه هي صفحاتي الشخصية لتواصل حول الخدمات
+
+
+
+</body>
+</html>
